@@ -15,7 +15,7 @@ puis il faut remplir : xrun of at least ([0-9|\.]+) msecs
 - or 
 - enter in terminal without ardour: pactl load-module module-loopback
 - and run : pavucontrol, in "sortie", augmente latency vers 300 au moins
-- ![alt text](111.png "Title")
-- ![alt text](dfghdth.jpg "Title")
-- ![alt text](loopback1.png "Title")
+- ![alt text](static/111.png "Title")
+- ![alt text](static/dfghdth.jpg "Title")
+- ![alt text](static/loopback1.png "Title")
 
