@@ -15,6 +15,11 @@ si ca marche pas
 
 - fais rm -r ~/.config/pulse
 
+teste avec
+-
+
+- speaker-test -c 2 -t wav
+
 pour une carte speciale
 -
 
