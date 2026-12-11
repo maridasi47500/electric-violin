@@ -46,7 +46,11 @@ Note : Laissez cette fenêtre de terminal ouverte tant que vous jouez.
 
 4. Résoudre les problèmes courants sous QjackCtl
 
-• Erreur "Device or resource busy" lors de alsa_in. Cela signifie que PulseAudio ou PipeWire bloque encore l'accès exclusif à la guitare. Fermez les applications utilisant le son ou lancez la commande précédée de pasuspender --  (ex: pasuspender -- alsa_in -j "Guitare_USB" -d hw:2,0).
+• Erreur "Device or resource busy" lors de alsa_in. Cela signifie que PulseAudio ou PipeWire bloque encore l'accès exclusif à la guitare. Fermez les applications utilisant le son ou lancez la commande précédée de pasuspender --  (ex: 
+````
+pasuspender -- alsa_in -j "Guitare_USB" -d hw:2,0
+````
+).
 • Grésillements ou coupures. Retournez dans Réglages de QjackCtl et augmentez la valeur Échantillons/Période (Frames/Period, passez de 256 à 512 ou 1024), puis redémarrez JACK.
 Si la commande alsa_in affiche une erreur, copiez-collez ici le résultat de arecord -l et le message d'erreur du terminal afin que je puisse vous donner la commande exacte.
 
@@ -119,7 +123,9 @@ Voici comment rediriger le son de votre navigateur et de toutes vos applications
 Sur les versions récentes d'Ubuntu (22.10, 24.04 et plus) qui utilisent PipeWire, ce pont ne se crée pas toujours tout seul.
 • Activer le pont manuellement. Ouvrez un terminal et tapez la commande suivante pour forcer le lien entre le son du PC et JACK :
 bash
+````
 pactl load-module module-jack-sink
+````
 Utilisez le code avec précaution.
 Tout fonctionne-t-il maintenant ensemble (guitare + navigateur), ou souhaitez-vous qu'on ajoute VMPK (le piano) dans le même circuit ?
 
