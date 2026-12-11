@@ -14,6 +14,7 @@ guitarix
 -
 
 ![guitarix graph](./guitarix.png)
+![ardour graph](./ardourviolin1.png)
 
 Avec QjackCtl, vous utilisez le serveur audio JACK, qui est la référence sur Linux pour jouer de la guitare avec une latence quasi nulle.
 Par défaut, JACK ne peut se connecter qu'à un seul périphérique USB à la fois. C'est pour cela que votre deuxième périphérique USB n'apparaît pas dans QjackCtl et que rien ne sort.
